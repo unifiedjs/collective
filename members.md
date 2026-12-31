@@ -379,8 +379,8 @@ If the nominee is added to a collective team, the following steps additionally
 apply:
 
 * Enactor adds the nominee to OpenCollective
-* [**@wooorm**][wooorm] sets up an email address for the nominee and ensures
-  the relevant collective email addresses are forwarded to it
+* [**@wooorm**][wooorm] sets up an [email address][email] for the nominee and
+  ensures the relevant collective email addresses are forwarded to it
 * Nominee confirms emails can be received
 
 ### Awarding
@@ -464,6 +464,8 @@ steps additionally apply:
   relevant collective email addresses are no longer forwarded to them.
 
 <!-- Definitions -->
+
+[email]: permissions.md#email
 
 [humans]: data/humans.yml
 

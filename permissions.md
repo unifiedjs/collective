@@ -140,6 +140,7 @@ Maintainers of collective teams have personal addresses:
 * `john@unifiedjs.com` — [**@johno**][johno]
 * `christian@unifiedjs.com` — [**@ChristianMurphy**][christianmurphy]
 * `merlijn@unifiedjs.com` — [**@Murderlon**][murderlon]
+* `remco@unifiedjs.com` — [**@remcohaszing**][remcohaszing]
 * `richard@unifiedjs.com` — [**@RichardLitt**][richardlitt]
 * `olivia@unifiedjs.com` — [**@komaeda**][komaeda]
 
@@ -154,6 +155,21 @@ The following collective email addresses are in use:
 
 Maintainers of collective teams are required to read emails sent to them and,
 when needed, to respond.
+
+For reference, the steps to set up an email address:
+
+* on [Mailgun][], switch to the EU region
+* under **Receiving**, forward the new address to the person’s actual address,
+  if needed, also add that to the relevant collective addresses (`contact`,
+  `moderation`, `security`)
+* under **Domain settings** → **SMTP credentials**, add a user for the new
+  address, privately share the password
+
+The person then adds the address in Gmail, under **Accounts and import** →
+**Send mail as**, with server `smtp.eu.mailgun.org`, port `587` (TLS), and the
+whole new address as username.
+
+To remove an address, undo the steps in Mailgun.
 
 ## License
 
@@ -191,6 +207,8 @@ This work is licensed under a
 [npm-tools]: https://github.com/unifiedjs/npm-tools
 
 [opencollective]: https://opencollective.com
+
+[remcohaszing]: https://github.com/remcohaszing
 
 [richardlitt]: https://github.com/RichardLitt
 
