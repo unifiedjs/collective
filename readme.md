@@ -77,7 +77,7 @@ They:
   deciding on initiatives, whether small or substantial
 * **Nominate team members**:
   nominating individuals making significant and valuable contributions across
-  to be part of the team
+  the scope to be part of the team
 
 Teams should be made up of:
 
