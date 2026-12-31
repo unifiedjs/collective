@@ -139,7 +139,7 @@ in violation of the code of conduct, that the code of conduct is enforced,
 and of future enforcements for continued violations.
 
 * Enactor posts a warning within the original thread, confirming the
-  justification of why moderation was warranted, that this their first or
+  justification of why moderation was warranted, that this is their first or
   second official warning, and how a third violation is enforced
 
 ### Expulsion

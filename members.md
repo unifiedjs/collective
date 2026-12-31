@@ -51,7 +51,7 @@ Participation includes dealing in the projects governed by the collective (such
 as using, distributing, or selling), and activity such as code, comments,
 commits, edits, emails, issues, posts, pull requests, or tweets.
 
-Spaces includes any online or offline place such as email, GitHub, npm, or
+Spaces include any online or offline place such as email, GitHub, npm, or
 Twitter.
 
 Persons are further divided into two groups: users and members.
@@ -167,7 +167,7 @@ Additional policy is needed to define *bad-faith* scenarios.
 ### Motion to nominate a contributor
 
 A user (the nominee) is nominated by a member (the movant) to become a
-contributor on one or more team.
+contributor on one or more teams.
 Users are free to contact members beforehand to suggest their own nomination.
 
 A motion to nominate a contributor cannot be requested to collective teams.
@@ -291,9 +291,9 @@ duty.
 
 The movant must open an issue on `unifiedjs/collective` to request the motion.
 It is discouraged to request to resign if the nominee is the lead, or the last
-maintainer of a team, before finding suitable replacement.
+maintainer of a team, before finding a suitable replacement.
 The motion must include the new role the nominee wishes to have, which must
-require less participation that their current role (one of: merger, maintainer,
+require less participation than their current role (one of: merger, maintainer,
 or contributor).
 
 The motion cannot be dismissed.
@@ -315,18 +315,18 @@ The movant must open an issue on the team’s governance repository to request t
 motion.
 The motion asks current maintainers for their continued volunteering efforts.
 
-Any maintainer that responds affirmative remains on the team in their current
+Any maintainer that responds affirmatively remains on the team in their current
 role.
 
 The motion cannot be dismissed.
 
 The motion is accepted after 14 days.
-Maintainer that did not respond (the nominees) are treated as if they had
+Maintainers that did not respond (the nominees) are treated as if they had
 requested a *motion to be excused from duty* with a role of `contributor`.
 The movant enacts the motion by following the *offboarding* playbook for the
 nominees.
 The offboarding may take up to 45 days (in case of a collective team maintainer)
-or 7 days (in case of a releaser) if suitable replacements needs to be found.
+or 7 days (in case of a releaser) if suitable replacements need to be found.
 After offboarding the nominees are immediately eligible to *request to become a
 maintainer* again.
 
@@ -441,7 +441,7 @@ maintainer, they are also excused from duty as lead of any organization teams.
 * If the nominee is being excused from duty as a collective moderation team
   maintainer, and the team is getting too small, the collective core team
   appoints a guest moderator.
-  The guest moderator and remaining moderators are tasked with finding
+  The guest moderator and remaining moderators are tasked with finding a
   suitable replacement.
   This may take up to 45 days
 * If the nominee is being excused from duty as a releaser and the set of

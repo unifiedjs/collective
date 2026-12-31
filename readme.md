@@ -651,7 +651,7 @@ This work is licensed under a
 
 [dfn-project]: #project
 
-[django]: https://github.com/django/deps/blob/HEAD/accepted/0010-new-governance.rst
+[django]: https://github.com/django/deps/blob/HEAD/final/0010-new-governance.rst
 
 [electron]: https://github.com/electron/governance
 

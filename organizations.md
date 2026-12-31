@@ -69,7 +69,7 @@ Organizations define how they maintain their projects but the following section,
 
 The collective defines how projects are managed in the *Management* section.
 
-Organizations can have **meta projects** that to discuss maintenance and
+Organizations can have **meta projects** to discuss maintenance and
 management.
 Some meta projects are required by the collective, as described in the
 *Meta projects* section.
@@ -121,7 +121,7 @@ thereafter subject to the governance policies of the collective.
 
 Any member may **create a new project**.
 This is an informal initiative and does not involve requesting a motion.
-Governance dictates that all members except for the team lead thereafter loose
+Governance dictates that all members except for the team lead thereafter lose
 certain permissions on that project.
 
 Any member may **fork a project**.
@@ -133,7 +133,7 @@ Members may do this through an informal initiative that does not involve
 requesting a motion.
 Any person can do this through a formal initiative that involves a *motion to
 grant governance*.
-Governance dictates that persons thereafter loose certain permissions on that
+Governance dictates that persons thereafter lose certain permissions on that
 project.
 A formal motion can result in more permissions.
 
@@ -162,7 +162,7 @@ states where and how organization policies deviate.
 The `.github` project contains community health files for the organization.
 This project has a special name supported by GitHub to provide default community
 health files for a whole organization.
-As unified collective organizations typically consists of many projects, having
+As unified collective organizations typically consist of many projects, having
 defaults makes sense.
 Other projects may overwrite these files.
 
@@ -275,7 +275,7 @@ The *archival* playbook is followed when a *motion to archive a project* is
 accepted.
 The enactor of the playbook is a lead of a team.
 The result of *archival* is that packages are deprecated and a repository is
-archived, because the project no longer maintained by the collective.
+archived, because the project is no longer maintained by the collective.
 
 * If the project includes published packages, enactor (or a by the enactor
   appointed releaser) deprecates them when needed
@@ -327,7 +327,7 @@ collective.
 * If the project includes published packages, member invites
   [**@wooorm**][wooorm] as a maintainer to all packages
 * Enactor transfers the project to the organization
-* If the member is contributor on the team, enactor configures member as a
+* If the member is a contributor on the team, enactor configures member as a
   guest maintainer in [`github-tools`][gh-tools]
 * Tooling will automatically update [permissions][] on GitHub and npm within
   24 hours.
