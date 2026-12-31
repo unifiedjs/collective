@@ -471,13 +471,13 @@ steps additionally apply:
 
 [search-collective]: https://github.com/search?q=org:unifiedjs+org:vfile+org:syntax-tree+org:remarkjs+org:rehypejs+org:retextjs+org:redotjs+org:micromark+org:mdx-js
 
-[search-comments]: https://github.com/search?type=Issues&o=desc&s=created&q=org:vfile+commenter:ChristianMurphy
+[search-comments]: https://github.com/search?type=Issues\&o=desc\&s=created\&q=org:vfile+commenter:ChristianMurphy
 
-[search-commits]: https://github.com/search?type=Commits&o=desc&s=committer-date&q=org:syntax-tree+author:eush77
+[search-commits]: https://github.com/search?type=Commits\&o=desc\&s=committer-date\&q=org:syntax-tree+author:eush77
 
-[search-issues]: https://github.com/search?type=Issues&o=desc&s=created&q=org:remarkjs+author:ben-eb
+[search-issues]: https://github.com/search?type=Issues\&o=desc\&s=created\&q=org:remarkjs+author:ben-eb
 
-[search-reviews]: https://github.com/search?type=Issues&o=desc&s=created&q=org:unifiedjs+reviewed-by:Murderlon
+[search-reviews]: https://github.com/search?type=Issues\&o=desc\&s=created\&q=org:unifiedjs+reviewed-by:Murderlon
 
 [teams]: data/teams.yml
 
