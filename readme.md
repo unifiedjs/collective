@@ -378,9 +378,6 @@ The **mdx team** is an *[organization][]* team responsible for
 * Brent Jackson
   ([**@jxnblk**](https://github.com/jxnblk))
   \<jxnblk\@gmail.com>
-* Guillermo Rauch
-  ([**@rauchg**](https://github.com/rauchg))
-  \<rauchg\@gmail.com>
 * Jessica Stokes
   ([**@ticky**](https://github.com/ticky))
   \<hello\@jessicastokes.net>
