@@ -37,6 +37,11 @@ const teams = yaml.parse(
 
 const own = {}.hasOwnProperty
 
+/** @type {Array<Role>} */
+const collectiveRoles = ['contributor', 'maintainer']
+/** @type {Array<Role>} */
+const organizationRoles = ['contributor', 'merger', 'releaser']
+
 /** @type {Plugin<[], Root>} */
 export default function listOfHumans() {
   return function (tree, file) {
@@ -65,6 +70,7 @@ export default function listOfHumans() {
           children: [{type: 'text', value: 'Members'}]
         }
       ]
+      const roles = team.collective ? collectiveRoles : organizationRoles
       /** @type {Partial<Record<Role, Array<string>>>} */
       const byRole = {}
       /** @type {string} */
@@ -73,6 +79,22 @@ export default function listOfHumans() {
       for (human in team.humans) {
         if (own.call(team.humans, human)) {
           const role = team.humans[human]
+
+          if (!roles.includes(role)) {
+            file.fail(
+              'Unexpected role `' +
+                role +
+                '` for `' +
+                human +
+                '` in team `' +
+                name +
+                '`, expected `' +
+                roles.join('`, `') +
+                '`',
+              start
+            )
+          }
+
           const list = byRole[role]
           if (Array.isArray(list)) {
             list.push(human)
