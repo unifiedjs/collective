@@ -122,7 +122,7 @@ export default function listOfHumans() {
         )
       }
 
-      return [start].concat(content, end)
+      return [start, ...content, end]
     })
   }
 }
@@ -140,12 +140,10 @@ function list(team, users) {
     children: users
       .map((github) => {
         const human = humans.find((p) => p.github === github)
-        assert(human, 'expected human')
+        assert.ok(human, 'expected human')
         return human
       })
-      .sort((a, b) => {
-        return a.name.localeCompare(b.name)
-      })
+      .sort((a, b) => a.name.localeCompare(b.name))
       .map((human) => {
         /** @type {Array<PhrasingContent>} */
         const content = [
