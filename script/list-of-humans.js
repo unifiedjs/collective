@@ -14,8 +14,8 @@
  *
  * @typedef Human
  * @property {string} name
- * @property {string} email
- * @property {string} url
+ * @property {string | undefined} [email]
+ * @property {string | undefined} [url]
  * @property {string} github
  * @property {string | undefined} [npm]
  */
