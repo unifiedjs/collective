@@ -30,7 +30,7 @@
   npm: ticky
 - name: John Otander
   email: johnotander@gmail.com
-  url: http://johnotander.com
+  url: https://johno.com
   github: johno
   npm: johno
 - name: Jonathan Haines
@@ -52,7 +52,7 @@
   github: kmck
   npm: kmck
 - name: Laurie Barth
-  url: https://laurieontech.dev/
+  url: https://laurieontech.com
   github: laurieontech
   npm: laurieontech
 - name: Marouane Fazouane
@@ -88,7 +88,6 @@
   npm: richardlitt
 - name: Sidhartha Chatterjee
   email: me@sidharthachatterjee.com
-  url: http://sidharthachatterjee.com
   github: sidharthachatterjee
   npm: sidharthachatterjee
 - name: Stephan Schneider
@@ -111,6 +110,6 @@
   npm: vhf
 - name: Zeke Sikelianos
   email: zeke@sikelianos.com
-  url: http://zeke.sikelianos.com
+  url: https://zeke.sikelianos.com
   github: zeke
   npm: zeke

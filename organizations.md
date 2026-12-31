@@ -352,7 +352,7 @@ collective.
 
 [c-support]: https://github.com/unifiedjs/.github/blob/main/support.md
 
-[gh-labels]: https://help.github.com/en/articles/about-labels
+[gh-labels]: https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels
 
 [gh-tools]: https://github.com/unifiedjs/github-tools
 

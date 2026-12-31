@@ -164,9 +164,9 @@ This work is licensed under a
 
 [christianmurphy]: https://github.com/ChristianMurphy
 
-[gh-org-perms]: https://help.github.com/en/articles/permission-levels-for-an-organization#permission-levels-for-an-organization
+[gh-org-perms]: https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization
 
-[gh-repo-perms]: https://help.github.com/en/articles/repository-permission-levels-for-an-organization#repository-access-for-each-permission-level
+[gh-repo-perms]: https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization#permissions-for-each-role
 
 [gh-tools]: https://github.com/unifiedjs/github-tools
 
